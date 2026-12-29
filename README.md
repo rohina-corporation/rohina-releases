@@ -7,9 +7,9 @@ Partage des fichiers entre tes appareils sur le même réseau local, même sans 
 | Système | Version | Téléchargement |
 | --- | --- | --- |
 | **Windows** | 0.7.0 | [Windows x64 (.exe)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_x64-setup.exe) |
-| **Mac** | 0.7.0 | [Apple Silicon (.dmg)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_aarch64.dmg) · [Intel (.dmg)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_x64.dmg) |
-| **Linux x64** | 0.7.0 | [Ubuntu et Debian (.deb)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_amd64.deb) · [Fedora (.rpm)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_x86_64.rpm) · [AppImage](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_amd64.AppImage) |
-| **Android** | 0.6.0 | [Télécharger l’APK ARM64](https://github.com/rohina-corporation/rohina-releases/releases/download/android-v0.6.0/ROHINA-Mobile-0.6.0-arm64.apk) · [Voir la version mobile](https://github.com/rohina-corporation/rohina-releases/releases/tag/android-v0.6.0) |
+| **Mac** | 0.7.0 | [Apple Silicon (.dmg)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_aarch64.dmg)<br>[Intel (.dmg)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_x64.dmg) |
+| **Linux x64** | 0.7.0 | [Ubuntu et Debian (.deb)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_amd64.deb)<br>[Fedora (.rpm)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_x86_64.rpm)<br>[AppImage](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_amd64.AppImage) |
+| **Android** | 0.6.0 | [Télécharger l’APK ARM64](https://github.com/rohina-corporation/rohina-releases/releases/download/android-v0.6.0/ROHINA-Mobile-0.6.0-arm64.apk)<br>[Voir la version mobile](https://github.com/rohina-corporation/rohina-releases/releases/tag/android-v0.6.0) |
 
 **Quel Mac choisir ?** Dans le menu Apple, ouvre « À propos de ce Mac ». Choisis Apple Silicon si tu vois une puce Apple M1, M2 ou plus récente, ou Intel si tu vois un processeur Intel.
 
