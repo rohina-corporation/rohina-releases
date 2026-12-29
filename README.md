@@ -7,8 +7,7 @@ Partage des fichiers entre tes appareils sur le même réseau local, même sans 
 | Système | Version | Téléchargement |
 | --- | --- | --- |
 | **Windows** | 0.7.2 | [Windows x64 (.exe)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.2/ROHINA_0.7.2_x64-setup.exe) |
-| **Mac** | 0.7.2 | [Apple Silicon (.dmg)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.2/ROHINA_0.7.2_aarch64.dmg)
-| **Mac Intel** | 0.7.1 | [Intel (.dmg)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.1/ROHINA_0.7.1_x64.dmg) |
+| **Mac** | 0.7.2 | [Apple Silicon (.dmg)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.2/ROHINA_0.7.2_aarch64.dmg)<br>[Intel (.dmg)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.2/ROHINA_0.7.2_x64.dmg) |
 | **Linux x64** | 0.7.2 | [Ubuntu et Debian (.deb)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.2/ROHINA_0.7.2_amd64.deb)<br>[Fedora (.rpm)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.2/ROHINA_0.7.2_x86_64.rpm)<br>[AppImage](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.2/ROHINA_0.7.2_amd64.AppImage) |
 | **Android** | 0.6.7 | [Télécharger l’APK ARM64](https://github.com/rohina-corporation/rohina-releases/releases/download/android-v0.6.7/ROHINA-Mobile-0.6.7-arm64.apk)<br>[Voir la version mobile](https://github.com/rohina-corporation/rohina-releases/releases/tag/android-v0.6.7) |
 
@@ -30,7 +29,7 @@ Pour les échanges avec Android, limite chaque sélection à 1 Go. Au-delà de 1
 
 ### Mises à jour
 
-La version 0.7.2 est disponible en téléchargement manuel pour Windows, Linux et Mac Apple Silicon. La mise à jour intégrée sur ordinateur reste sur la version 0.7.1 en attendant Mac Intel. Pour rechercher une mise à jour, choisis **Vérifier les mises à jour**. Sur Android, ce bouton se trouve dans **Mon appareil**.
+Pour rechercher une mise à jour, choisis **Vérifier les mises à jour**. Sur Android, ce bouton se trouve dans **Mon appareil**.
 
 Pour une installation manuelle, un seul téléchargement du tableau suffit. Les fichiers `latest.json`, `.sig` et `.app.tar.gz` servent aux mises à jour intégrées.
 
