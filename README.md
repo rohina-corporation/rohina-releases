@@ -1,15 +1,36 @@
-# ROHINA pour Windows
+# ROHINA pour ordinateur et mobile
 
-ROHINA permet de partager des fichiers et des dossiers entre ordinateurs sur un même réseau local. Aucun accès Internet n’est nécessaire pour les transferts.
+Partage des fichiers entre tes appareils sur le même réseau local, même sans accès à Internet.
 
 ## Télécharger ROHINA
 
-Ouvre la [dernière version disponible](https://github.com/rohina-corporation/rohina-releases/releases/latest) et sélectionne le fichier dont le nom se termine par `x64-setup.exe`. Si aucune version n’est encore affichée, la première publication est en préparation.
+| Système | Version | Téléchargement |
+| --- | --- | --- |
+| **Windows** | 0.7.0 | [Windows x64 (.exe)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_x64-setup.exe) |
+| **Mac** | 0.7.0 | [Apple Silicon (.dmg)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_aarch64.dmg) · [Intel (.dmg)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_x64.dmg) |
+| **Linux x64** | 0.7.0 | [Ubuntu et Debian (.deb)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_amd64.deb) · [Fedora (.rpm)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_x86_64.rpm) · [AppImage](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.7.0/ROHINA_0.7.0_amd64.AppImage) |
+| **Android** | 0.6.0 | [Télécharger l’APK ARM64](https://github.com/rohina-corporation/rohina-releases/releases/download/android-v0.6.0/ROHINA-Mobile-0.6.0-arm64.apk) · [Voir la version mobile](https://github.com/rohina-corporation/rohina-releases/releases/tag/android-v0.6.0) |
 
-La version Windows x64 nécessite Microsoft Edge WebView2. Si tu utilises encore la version 0.3.1 ou une version antérieure, quitte ROHINA dans la zone de notification avant de lancer le nouvel installateur.
+**Quel Mac choisir ?** Dans le menu Apple, ouvre « À propos de ce Mac ». Choisis Apple Silicon si tu vois une puce Apple M1, M2 ou plus récente, ou Intel si tu vois un processeur Intel.
 
-## Mises à jour
+> Les versions Mac sont signées localement, sans certificat Apple Developer ID ni notarisation. macOS peut bloquer leur ouverture.
 
-À partir de la version 0.4.0, ROHINA recherche les mises à jour chaque jour. Le bouton **Vérifier les mises à jour** lance une vérification immédiate. Tu peux reporter le téléchargement et choisir le moment de l’installation.
+### Installation
 
-Les fichiers `latest.json` et `.sig` servent à la mise à jour intégrée. Seul l’installateur Windows est nécessaire pour une installation manuelle.
+- **Windows** nécessite Microsoft Edge WebView2. Si tu utilises ROHINA 0.3.1 ou une version antérieure, quitte l’application depuis la zone de notification avant l’installation.
+- **Linux** — si tu choisis l’AppImage, rends le fichier exécutable. Prévois Zenity ou KDialog pour choisir un dossier et un service de secrets compatible pour Premium.
+- **Android** — si tu utilises une préversion de test, exporte tes fichiers reçus avant de la désinstaller. [Consulter les instructions pour Android](https://github.com/rohina-corporation/rohina-releases/releases/tag/android-v0.6.0).
+
+### Premier transfert
+
+Ouvre ROHINA sur les deux appareils et autorise l’accès au réseau local si nécessaire. Sur un réseau filaire, active Ethernet. Choisis le destinataire et compare les codes. Tant que les appareils restent connectés, tu peux envoyer des fichiers dans les deux sens.
+
+Pour les échanges avec Android, limite chaque sélection à 1 Go. Au-delà de 1 Go entre ordinateurs, Premium est requis sur l’appareil qui envoie.
+
+### Mises à jour
+
+Pour rechercher une nouvelle version, choisis **Vérifier les mises à jour**. Sur Android, ce bouton se trouve dans **Mon appareil**.
+
+Pour une installation manuelle, un seul téléchargement du tableau suffit. Les fichiers `latest.json`, `.sig` et `.app.tar.gz` servent aux mises à jour intégrées.
+
+[Dernière version Desktop](https://github.com/rohina-corporation/rohina-releases/releases/latest) · [Toutes les versions](https://github.com/rohina-corporation/rohina-releases/releases)
