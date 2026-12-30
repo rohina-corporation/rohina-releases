@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 330" fill="none">
+<defs>
+ <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#ffffff" opacity=".28"/></pattern>
+ <linearGradient id="sun" x2=".5" y2="1"><stop stop-color="#ff9459"/><stop offset="1" stop-color="#ff5024"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#4A4257"/><stop offset="1" stop-color="#211D2A"/></linearGradient>
+</defs>
+<g stroke="#ff7035" opacity=".32"><circle cx="280" cy="165" r="141"/><circle cx="280" cy="165" r="164"/><circle cx="280" cy="165" r="190"/><circle cx="280" cy="165" r="219"/></g>
+<circle cx="280" cy="165" r="120" fill="url(#sun)"/>
+<path fill="url(#dots)" d="M50 153h116v114H50zM335 39h106v85H335z"/>
+<g transform="rotate(-6 222 180)" stroke="#191621" stroke-width="4" stroke-linejoin="round">
+<rect x="93" y="103" width="254" height="160" rx="13" fill="#928b96"/>
+<rect x="87" y="100" width="254" height="160" rx="13" fill="#fff4df"/>
+<rect x="97" y="110" width="234" height="140" rx="5" fill="url(#glass)" stroke-width="2"/>
+<path d="M62 253h304v5q-4 15-27 15H89q-22 0-27-15z" fill="#c0b8b2"/>
+<path d="M63 254h302" stroke="#fff4df" stroke-width="6"/>
+<path d="M182 254h64" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g transform="rotate(10 393 200)" stroke="#191621" stroke-width="4">
+<rect x="338" y="124" width="95" height="167" rx="17" fill="#938b91"/>
+<rect x="344" y="121" width="93" height="167" rx="17" fill="#fff5e4"/>
+<rect x="351" y="128" width="79" height="153" rx="12" fill="url(#glass)" stroke-width="2"/>
+<path d="M380 134h21M381 275h19" stroke-linecap="round"/>
+</g>
+<path d="M223 138C232 8 426 55 390 170" stroke="#211d2a" stroke-width="4" stroke-dasharray="6 7"/>
+<path d="M223 138C232 8 426 55 390 170" stroke="#fff5e4" stroke-width="2" stroke-dasharray="6 7"/>
+<g transform="rotate(13 304 68)" stroke="#211d2a" stroke-width="3" stroke-linejoin="round">
+<rect x="270" y="33" width="65" height="69" rx="7" fill="#fff5e4"/>
+<path fill="#ffd1ae" d="M277 40h51v46h-51z"/><circle cx="290" cy="53" r="6" fill="#ff592b" stroke="none"/>
+<path d="m277 78 14-15 10 9 12-15 15 17v12h-51z" fill="#ff592b"/></g>
+<g stroke="#FFF3DE" stroke-linecap="round" stroke-width="3"><path d="M99 59h18m-9-9v18m350 137h16m-8-8v16M265 291h11m-5-5v10"/><path d="m450 88 10-10m-3 22 15-3m-35-18 2-13" stroke="#ff7949"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" x="165" y="131" width="96" height="96" transform="rotate(-6 213 179)" viewBox="132 0 1000 1000" fill="#FFF7E9" fill-rule="evenodd">
+<title>ROHINA</title>
+<g id="Tressage">
+<path d="M355 622 284 551C257 524 258 481 284 456L461 280Q508 240 560 282L606 329 382 552Q348 587 355 622Z"/>
+<path d="M465 735 369 637Q363 608 400 568L465 499Z"/>
+<path d="M575 482V379L614 340 685 411Q693 419 701 411L712 400V482Z"/>
+<path d="M836 298 980 443C1009 472 1005 515 977 543L790 735Q761 765 722 730L674 682 836 511Z"/>
+<path d="M575 556H712V626L666 674 617 625Q608 615 598 625L584 639 685 742Q717 775 762 766L672 861C650 884 611 884 586 859L473 743 575 633Z"/>
+</g>
+<path id="Corail" fill="#FF592B" d="M492 246 592 140C615 116 650 116 678 141L829 292 712 409 712 401 716 397 593 269Q551 228 492 246Z"/>
+</svg><svg xmlns="http://www.w3.org/2000/svg" x="358" y="172" width="65" height="65" transform="rotate(10 390 204)" viewBox="132 0 1000 1000" fill="#FFF7E9" fill-rule="evenodd">
+<title>ROHINA</title>
+<g >
+<path d="M355 622 284 551C257 524 258 481 284 456L461 280Q508 240 560 282L606 329 382 552Q348 587 355 622Z"/>
+<path d="M465 735 369 637Q363 608 400 568L465 499Z"/>
+<path d="M575 482V379L614 340 685 411Q693 419 701 411L712 400V482Z"/>
+<path d="M836 298 980 443C1009 472 1005 515 977 543L790 735Q761 765 722 730L674 682 836 511Z"/>
+<path d="M575 556H712V626L666 674 617 625Q608 615 598 625L584 639 685 742Q717 775 762 766L672 861C650 884 611 884 586 859L473 743 575 633Z"/>
+</g>
+<path  fill="#FF592B" d="M492 246 592 140C615 116 650 116 678 141L829 292 712 409 712 401 716 397 593 269Q551 228 492 246Z"/>
+</svg></svg>

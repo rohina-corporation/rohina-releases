@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Télécharger ROHINA pour Windows, Mac, Linux et Android</title>
+<meta name="description" content="Télécharge ROHINA et partage des fichiers entre téléphones et ordinateurs sur le réseau local, même sans Internet.">
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="downloads.js"></script>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol></svg>
+<nav><a class="brand" href="./"><img src="logo.svg" alt="" width="48" height="48">ROHINA</a><a href="#aide">Aide à l’installation <b>↘</b></a></nav>
+<main>
+<section class="hero">
+<div><h1>Télécharger <em>ROHINA</em></h1>
+<p>Partage tes fichiers entre téléphone et ordinateur, même sans Internet.</p>
+<a id="primary" href="#versions"><svg aria-hidden="true"><use href="#down"/></svg><span>Choisir mon appareil</span></a></div>
+<img src="transfer.svg" alt="" width="540" height="330">
+</section>
+<section id="versions"><h2>Tous les téléchargements</h2>
+<div class="cards">
+<article id="os0"><header><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 5l12-2v12H2zm14-2.3L30 .6V15H16zM2 17h12v12L2 27zm14 0h14v14.4L16 29z"/></svg><h3>Windows</h3><small>v0.8.0</small></header>
+<a href="https://github.com/rohina-corporation/rohina-releases/releases/download/v0.8.0/ROHINA_0.8.0_x64-setup.exe">Windows x64 <span>.exe</span><svg aria-hidden="true"><use href="#down"/></svg></a>
+</article>
+<article id="os1"><header><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25 17c0-4 3-6 4-6-2-3-5-4-7-4-3 0-5 2-6 2-2 0-4-2-6-2-4 0-8 4-8 10 0 6 5 15 9 15 2 0 3-2 5-2s4 2 6 2c3 0 6-5 8-9-3-1-5-3-5-6M22 0c-4 0-7 4-7 7 4 0 7-3 7-7"/></svg><h3>macOS</h3><small>v0.8.0</small></header>
+<a href="https://github.com/rohina-corporation/rohina-releases/releases/download/v0.8.0/ROHINA_0.8.0_aarch64.dmg">Apple Silicon <span>.dmg</span><svg aria-hidden="true"><use href="#down"/></svg></a>
+<a href="https://github.com/rohina-corporation/rohina-releases/releases/download/v0.8.0/ROHINA_0.8.0_x64.dmg">Intel <span>.dmg</span><svg aria-hidden="true"><use href="#down"/></svg></a>
+</article>
+<article id="os2"><header><svg viewBox="0 0 32 32" aria-hidden="true"><g stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 12Q7 1 16 1t7 11q12 17-7 17T9 12Z"/><ellipse cx="16" cy="21" rx="7" ry="8" fill="var(--paper)"/><path d="M11 11q-1-8 5-4 6-4 5 4l-5 4zM3 25l6-2 4 7H2zm26 0-6-2-4 7h11z" fill="var(--paper)"/></g><circle cx="14" cy="10" r="1"/><circle cx="18" cy="10" r="1"/><path d="m12 12 4 3 4-3z"/></svg><h3>Linux</h3><small>v0.8.0</small></header>
+<a href="https://github.com/rohina-corporation/rohina-releases/releases/download/v0.8.0/ROHINA_0.8.0_amd64.deb">Ubuntu / Debian <span>.deb</span><svg aria-hidden="true"><use href="#down"/></svg></a>
+<a href="https://github.com/rohina-corporation/rohina-releases/releases/download/v0.8.0/ROHINA_0.8.0_x86_64.rpm">Fedora <span>.rpm</span><svg aria-hidden="true"><use href="#down"/></svg></a>
+<a href="https://github.com/rohina-corporation/rohina-releases/releases/download/v0.8.0/ROHINA_0.8.0_amd64.AppImage">AppImage <svg aria-hidden="true"><use href="#down"/></svg></a>
+</article>
+<article id="os3"><header><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M0 24a16 16 0 0 1 32 0z"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m4 4 5 8m19-8-5 8"/><g fill="var(--paper)"><circle cx="9" cy="18" r="1.7"/><circle cx="23" cy="18" r="1.7"/></g></svg><h3>Android</h3><small>v0.7.3</small></header>
+<a href="https://github.com/rohina-corporation/rohina-releases/releases/download/android-v0.7.3/ROHINA-Mobile-0.7.3-arm64.apk">Android ARM64 <span>.apk</span><svg aria-hidden="true"><use href="#down"/></svg></a>
+</article>
+</div></section>
+<section id="aide"><h2>Aide à l’installation</h2>
+<details><summary>Quelle version choisir pour mon Mac ?</summary><p>Dans le menu Apple, ouvre « À propos de ce Mac ». Pour une puce Apple M1, M2 ou plus récente, choisis Apple Silicon. Pour un processeur Intel, choisis Intel.</p><p>Les versions Mac sont signées localement, sans certificat Apple Developer ID ni notarisation. macOS peut bloquer leur ouverture.</p></details>
+<details><summary>Quel format télécharger pour Linux ?</summary><p>Sur un ordinateur x64, choisis .deb pour Ubuntu ou Debian et .rpm pour Fedora. Pour utiliser l’AppImage, rends le fichier exécutable dans ses propriétés. Prévois Zenity ou KDialog pour choisir un dossier et un service de secrets compatible pour Premium.</p></details>
+<details><summary>Comment installer ROHINA sur Android ?</summary><p>Ouvre l’APK téléchargé sur ton téléphone ARM64 et confirme l’installation. Si tu utilises une préversion de test, exporte tes fichiers reçus avant de la désinstaller.</p></details>
+<details><summary>Comment installer ROHINA sur Windows ?</summary><p>Ouvre le fichier .exe et suis les étapes. ROHINA nécessite Microsoft Edge WebView2. Si tu utilises la version 0.3.1 ou une version antérieure, quitte ROHINA depuis la zone de notification avant de lancer l’installation.</p></details>
+</section>
+</main>
+<footer>ROHINA <a href="#">Retour en haut ↑</a></footer>
+</body></html>
