@@ -4,6 +4,8 @@ Partage des fichiers entre tes appareils sur le même réseau local, même sans 
 
 ## Télécharger ROHINA
 
+**[Ouvrir la page de téléchargement](https://rohina-corporation.github.io/rohina-releases/)** pour choisir la version adaptée à ton appareil et consulter l’aide à l’installation.
+
 | Système | Version | Téléchargement |
 | --- | --- | --- |
 | **Windows** | 0.8.0 | [Windows x64 (.exe)](https://github.com/rohina-corporation/rohina-releases/releases/download/v0.8.0/ROHINA_0.8.0_x64-setup.exe) |
